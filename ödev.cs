@@ -5,7 +5,7 @@ public class Reception
     public static void Main(string[] args)
     {
         string customerName = "Eyyup";
-        string customerSurname = "Bostan";
+        string customerSurname = "sözen";
         string customerTitle = "Manager";
         string customerWorkplace = "Office";
         
